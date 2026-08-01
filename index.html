@@ -1,0 +1,332 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tacos &quot;LOS MAS BUSCADOS&quot; | Bend, OR</title>
+<meta name="description" content="Real trompo al pastor and street tacos, parked at 197 NE 3rd St, Bend, OR &mdash; next to Motel 6. Call 503-676-0660.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rye&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#7a1418; --primary-bright:#a8241f; --primary-deep:#0d1b2e;
+  --glow:#ffb84d; --accent:#d94f3d; --accent-deep:#a8241f; --on-accent:#241008;
+  --cream:#f4ece0; --cream-muted:#a9b8c9; --bg-deep:#0d1b2e; --panel:#142b45; --ink:#0a141f;
+  --font-head:'Rye',Georgia,serif; --font-body:'Inter',system-ui,Arial,sans-serif;
+  --font-wanted:'Alfa Slab One',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:92px}
+body{font-family:var(--font-body);color:var(--cream);line-height:1.6;
+  background-color:var(--bg-deep);
+  background-image:url('img_wood.jpg');
+  background-size:cover;
+  background-position:center top;
+  background-attachment:fixed;
+  background-blend-mode:multiply;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.12;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.accent{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:7px;font-weight:700;font-family:var(--font-body);cursor:pointer;border:0;transition:background .25s ease,color .25s ease,border-color .25s ease,transform .2s ease,box-shadow .25s ease;font-size:15px}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{background:var(--accent-deep);transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.btn-ghost{background:transparent;border:1.5px solid var(--cream-muted);color:var(--cream)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--cream);transform:translateY(-2px)}
+.nav-cta .btn{padding:10px 20px;font-size:13px;border-radius:6px;letter-spacing:.5px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,20,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);padding:18px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:var(--font-head);font-weight:400;font-size:24px;color:var(--cream);display:flex;align-items:center;gap:10px;letter-spacing:.02em}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-weight:500;font-size:14px;letter-spacing:.5px;color:var(--cream-muted)}
+.nav-links a:hover{color:var(--cream)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.hamb{display:none;margin-left:auto;background:none;border:0;color:var(--cream);font-size:26px;cursor:pointer}
+.lang-toggle{position:fixed;top:98px;right:20px;background:rgba(10,20,31,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);color:var(--cream);font-size:11px;font-weight:700;letter-spacing:.06em;padding:5px 12px;border-radius:999px;cursor:pointer;font-family:var(--font-body);z-index:60;box-shadow:0 4px 12px rgba(0,0,0,.35);transition:background .2s ease}
+.lang-toggle:hover{background:rgba(10,20,31,.8)}
+@media(max-width:900px){.lang-toggle{top:94px;right:16px}}
+.mobile-menu{display:none;flex-direction:column;align-items:center;text-align:center;background:var(--panel);padding:16px 22px;gap:14px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{text-transform:uppercase;letter-spacing:.5px}
+.mobile-order-btn{background:var(--accent)!important;color:var(--on-accent)!important;font-weight:700;text-align:center;padding:12px;border-radius:6px;width:100%}
+.mobile-call-btn{background:transparent!important;color:var(--cream)!important;font-weight:700;text-align:center;border:1px solid rgba(255,255,255,.25);padding:12px;border-radius:6px;width:100%}
+.sec{padding-top:70px;padding-bottom:70px}
+.sec-tag{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.sec h2{font-size:32px;margin:8px 0 14px}
+.sec-head{text-align:center}
+.sec-head .sec-tag{display:block;margin-bottom:10px}
+.sec-head h2{margin-bottom:44px}
+.lead{color:var(--cream-muted);font-size:17px;max-width:640px}
+.badge-pill{display:inline-block;background:var(--accent);color:var(--on-accent);font-size:12px;font-weight:700;padding:6px 14px;border-radius:999px;letter-spacing:.5px;margin-bottom:22px}
+.hero{background:radial-gradient(ellipse at 70% 30%,#210a09 0%,#5a1414 45%,#210a09 100%);padding:80px 0 70px}
+.hero .wrap{display:flex;align-items:center;gap:56px}
+.hero-text{flex:1.1}
+.hero-photo{flex:0.9;display:flex;justify-content:center}
+.hero-photo-inner{position:relative;display:inline-block}
+.hero-frame{position:relative;width:340px;max-width:calc(100vw - 64px);border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.55);border:3px solid rgba(255,255,255,.18);aspect-ratio:1/1}
+.hero-frame img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;animation:heroFade 16s infinite}
+.hero-frame img:nth-child(1){animation-delay:0s}
+.hero-frame img:nth-child(2){animation-delay:4s}
+.hero-frame img:nth-child(3){animation-delay:8s}
+.hero-frame img:nth-child(4){animation-delay:12s}
+@keyframes heroFade{0%{opacity:0}3%{opacity:1}22%{opacity:1}28%{opacity:0}100%{opacity:0}}
+.hero-logo{position:absolute;bottom:-26px;right:-26px;width:104px;height:104px;border-radius:50%;z-index:2;display:flex;align-items:center;justify-content:center;text-align:center;background:radial-gradient(circle at 35% 30%,#3a5f8a,var(--ink) 75%);border:3px solid var(--glow);box-shadow:0 8px 20px rgba(0,0,0,.55);font-family:var(--font-head);color:var(--glow);font-size:11px;line-height:1.25;letter-spacing:.04em;padding:6px}
+.hero h1{font-size:clamp(30px,5vw,50px);line-height:1.15;margin-bottom:18px;font-weight:400}
+.hero .lead{max-width:440px;margin-bottom:30px;color:#e4d9c8}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.trust{background:rgba(0,0,0,.18);padding:26px 0;border-top:1px solid rgba(255,255,255,.06);border-bottom:1px solid rgba(255,255,255,.06)}
+.trust .wrap{display:flex;justify-content:space-around;text-align:center;flex-wrap:wrap;gap:20px}
+.trust-item .num{font-size:15px;font-weight:700;color:var(--cream)}
+.trust-item .lbl{font-size:12px;color:var(--cream-muted);margin-top:2px}
+#wanted{background:rgba(0,0,0,.14)}
+.wanted-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:26px}
+.wanted-card{background-image:linear-gradient(rgba(243,230,200,.35),rgba(243,230,200,.35)),url('img_parchment.jpg');background-size:cover;background-position:center;border-radius:4px;padding:18px 16px 22px;text-align:center;color:#2a1a10;position:relative;box-shadow:0 16px 32px rgba(0,0,0,.5),inset 0 0 0 6px rgba(42,26,16,.85),inset 0 0 0 8px rgba(243,230,200,.9);transform:rotate(var(--tilt,0deg))}
+.wanted-card:nth-child(2n){--tilt:-1.3deg}
+.wanted-card:nth-child(2n+1){--tilt:1.1deg}
+.wanted-headline{font-family:var(--font-wanted);font-size:26px;letter-spacing:.04em;color:#1a1108;margin-bottom:10px;text-shadow:1px 1px 0 rgba(0,0,0,.12)}
+.wanted-card .photo{width:100%;aspect-ratio:1/1;overflow:hidden;border:3px solid #2a1a10;margin-bottom:12px;filter:sepia(.3) contrast(1.05) saturate(1.05)}
+.wanted-card .photo img{width:100%;height:100%;object-fit:cover;display:block}
+.wanted-card h3{font-family:var(--font-head);font-size:20px;margin-bottom:6px;color:#241609;font-weight:400}
+.wanted-card .desc{font-size:12.5px;color:#4a3521;line-height:1.5;margin-bottom:10px;min-height:52px}
+.wanted-card .reward{display:inline-block;font-size:10.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#7a1418;border-top:2px solid #2a1a10;border-bottom:2px solid #2a1a10;padding:5px 2px}
+.pills{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.pill{background:var(--panel);border:1px solid rgba(255,255,255,.14);color:var(--cream);font-size:14px;font-weight:600;padding:9px 18px;border-radius:999px;position:relative;cursor:help}
+.pill .tip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(4px);background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;padding:6px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;box-shadow:0 6px 16px rgba(0,0,0,.4);z-index:5}
+.pill .tip::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--ink)}
+.pill:hover .tip,.pill:focus .tip,.pill.tip-show .tip{opacity:1;transform:translateX(-50%) translateY(0)}
+.story-flex{display:flex;align-items:center;gap:56px}
+.story-flex .story-text{flex:1}
+.story-img{flex:1;height:340px;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,.1)}
+.story-img img{width:100%;height:100%;object-fit:cover;display:block}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split.find{gap:40px}
+.map{border-radius:12px;overflow:hidden;height:320px;border:1px solid rgba(255,255,255,.1)}
+.map iframe{width:100%;height:100%;border:0;display:block}
+.cta-band{background:#3a1210;text-align:center;padding:60px 32px}
+.cta-band h2{font-size:clamp(24px,4vw,38px);color:var(--cream);margin-bottom:10px;font-weight:400}
+.cta-band p{color:#f0e4d4;margin-bottom:22px}
+.cta-buttons{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+.logo-divider{background:#3a1210;padding:44px 0;text-align:center;display:flex;justify-content:center}
+.logo-badge{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a5f8a,var(--ink) 75%);border:3px solid var(--glow);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--font-head);color:var(--glow);font-size:15px;line-height:1.3;padding:14px}
+.foot{background:transparent;padding:44px 0 30px;text-align:center}
+.foot h4{font-family:var(--font-head);font-size:18px;letter-spacing:.5px;margin-bottom:14px;color:var(--cream);text-transform:uppercase;font-weight:400}
+.foot a{color:var(--cream-muted);font-size:15px;display:block;margin-bottom:8px}
+.foot a:hover{color:var(--glow)}
+.foot-social{display:flex;justify-content:center;gap:24px;margin-bottom:12px}
+.social-icon{display:flex;align-items:center;justify-content:center;width:56px;height:56px;color:var(--cream-muted);transition:color .2s ease,transform .2s ease}
+.social-icon:hover{color:var(--cream);transform:translateY(-2px)}
+.social-icon svg{width:34px;height:34px}
+.foot-handle{color:var(--accent);font-weight:700;font-size:14px}
+.copyright{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:var(--cream-muted);opacity:.8;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.copyright .maintain-credit a{display:inline;margin-bottom:0;color:var(--accent);font-weight:600;opacity:1}
+.totop{position:fixed;bottom:28px;right:28px;width:56px;height:56px;background:none;border:0;cursor:pointer;padding:0;opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease;z-index:999;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.totop img{width:100%;height:100%;object-fit:contain;transform:rotate(-55deg)}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop.show:hover{transform:translateY(-3px) scale(1.1)}
+.version-flag{position:fixed;top:10px;left:10px;z-index:1000;background:var(--accent);color:var(--on-accent);font-size:11px;font-weight:700;letter-spacing:.06em;padding:6px 12px;border-radius:999px;text-transform:uppercase;box-shadow:0 4px 10px rgba(0,0,0,.4)}
+@media(max-width:900px){
+ .hero .wrap{flex-direction:column;gap:36px;text-align:center}
+ .hero-text{flex:none;width:100%}
+ .hero .lead{margin-left:auto;margin-right:auto}
+ .hero-btns{justify-content:center}
+ .hero-photo{flex:none;width:100%;order:-1}
+ .hero h1{font-size:34px}
+ .sec h2,.split h2{font-size:26px}
+ .split{grid-template-columns:1fr}
+ .wanted-grid{grid-template-columns:repeat(2,1fr)}
+ .story-flex{flex-direction:column}.story-img{flex:none;width:100%;height:280px}
+ .foot-grid{grid-template-columns:1fr}.nav-links,.nav-cta{display:none}.hamb{display:block}
+ .hero-logo{width:80px;height:80px;bottom:-18px;right:-8px;font-size:9px}
+}
+@media(max-width:560px){
+ .wanted-grid{grid-template-columns:1fr}
+}
+</style></head><body>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="#top">TACOS &ldquo;LOS MAS BUSCADOS&rdquo;</a>
+  <div class="nav-links">
+    <a href="menu.html" data-es="MEN&Uacute;">MENU</a>
+    <a href="#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-ghost" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+    <a class="btn btn-primary" href="#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  </div>
+  <button class="hamb" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
+</div>
+<div class="mobile-menu" id="mm">
+  <a href="menu.html" data-es="Men&uacute;">Menu</a>
+  <a class="mobile-order-btn" href="#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  <a class="mobile-call-btn" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+</div></nav>
+<button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">ESP</button>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="hero-text">
+    <span class="badge-pill" data-es="AUT&Eacute;NTICOS TACOS DE TROMPO &middot; BEND, OR">AUTHENTIC TACOS DE TROMPO &middot; BEND, OR</span>
+    <h1 data-es-html="Los Tacos M&aacute;s <span class=&quot;accent&quot;>Buscados</span> de Bend">Bend&rsquo;s Most <span class="accent">Wanted</span> Tacos</h1>
+    <p class="lead" data-es="Trompo al pastor de verdad, cortado fresco. Nueve prote&iacute;nas, preparadas al momento, estacionados en el lote de Stars junto al Motel 6.">Real trompo al pastor, shaved fresh off the spit. Nine proteins, made-to-order, parked in the Stars lot next to Motel 6.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="menu.html" data-es="VER MEN&Uacute;">VIEW MENU</a>
+      <a class="btn btn-ghost" href="#find" data-es="C&Oacute;MO LLEGAR">GET DIRECTIONS</a>
+    </div>
+  </div>
+  <div class="hero-photo"><div class="hero-photo-inner">
+    <div class="hero-frame">
+      <img src="img_trompo.jpg" alt="Trompo al pastor cooking over open flame">
+      <img src="img_tacos.jpg" alt="Tacos asada with salsa verde and radish">
+      <img src="img_quesadilla.jpg" alt="Steak quesadilla, griddled">
+      <img src="img_huarache.jpg" alt="Huarache topped with meat and veggies">
+    </div>
+    <div class="hero-logo">LOS MAS<br>BUSCADOS<br>&middot; BEND, OR &middot;</div>
+  </div></div>
+</div></header>
+
+<section class="trust"><div class="wrap">
+  <div class="trust-item"><div class="num" data-es="Trompo Real">Real Trompo</div><div class="lbl" data-es="Al pastor fresco, no congelado">Al pastor cut fresh, not frozen</div></div>
+  <div class="trust-item"><div class="num" data-es="9 Prote&iacute;nas">9 Proteins</div><div class="lbl" data-es="Asada &middot; Pastor &middot; Pollo y m&aacute;s">Asada &middot; Pastor &middot; Pollo &amp; more</div></div>
+  <div class="trust-item"><div class="num" data-es="Efectivo &middot; Venmo &middot; Zelle">Cash &middot; Venmo &middot; Zelle</div><div class="lbl" data-es="Como prefieras pagar">However you carry it</div></div>
+  <div class="trust-item"><div class="num">197 NE 3rd St</div><div class="lbl" data-es="Lote de Stars, junto al Motel 6">Stars lot, next to Motel 6</div></div>
+</div></section>
+
+<section class="sec" id="wanted"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-tag" data-es="LOS M&Aacute;S BUSCADOS">MOST WANTED</span>
+    <h2 data-es="Encu&eacute;ntralos Primero">Track These Down First</h2>
+  </div>
+  <div class="wanted-grid">
+    <div class="wanted-card">
+      <div class="wanted-headline" data-es="SE BUSCA">WANTED</div>
+      <div class="photo"><img src="img_tacos.jpg" alt="Tacos asada with salsa verde"></div>
+      <h3>Tacos</h3>
+      <p class="desc" data-es="Asada en abundancia sobre tortillas de ma&iacute;z, con salsa verde y r&aacute;bano fresco.">Asada piled high on corn tortillas, finished with salsa verde and fresh radish.</p>
+      <span class="reward" data-es="Se busca por: sabor intenso, sin disculpas">Wanted for: bold flavor, no apologies</span>
+    </div>
+    <div class="wanted-card">
+      <div class="wanted-headline" data-es="SE BUSCA">WANTED</div>
+      <div class="photo"><img src="img_quesadilla.jpg" alt="Steak quesadilla"></div>
+      <h3>Quesadillas</h3>
+      <p class="desc" data-es="Tortilla de harina a la plancha rellena de queso derretido y la carne de tu elecci&oacute;n.">Griddled flour tortilla stuffed with melted cheese and your choice of meat.</p>
+      <span class="reward" data-es="Se busca por: el hilo de queso">Wanted for: the cheese pull</span>
+    </div>
+    <div class="wanted-card">
+      <div class="wanted-headline" data-es="SE BUSCA">WANTED</div>
+      <div class="photo"><img src="img_vampiro.jpg" alt="Vampiro tostada"></div>
+      <h3>Vampiros</h3>
+      <p class="desc" data-es="Tortilla de ma&iacute;z crujiente a la parrilla, queso derretido y la carne de tu elecci&oacute;n, dorada en las orillas.">Crispy grilled corn tortilla, melted cheese, and meat of your choice, charred at the edges.</p>
+      <span class="reward" data-es="Se busca por: extra crujiente">Wanted for: extra crunch</span>
+    </div>
+    <div class="wanted-card">
+      <div class="wanted-headline" data-es="SE BUSCA">WANTED</div>
+      <div class="photo"><img src="img_huarache.jpg" alt="Huarache topped with meat and vegetables"></div>
+      <h3>Huaraches</h3>
+      <p class="desc" data-es="Base de masa cargada de carne, salsa, pepino y r&aacute;bano.">Masa base loaded with meat, salsa, cucumber, and radish.</p>
+      <span class="reward" data-es="Se busca por: llegar con hambre">Wanted for: showing up hungry</span>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec" id="serve"><div class="wrap">
+  <div class="sec-head">
+    <span class="sec-tag" data-es="LO QUE SERVIMOS">WHAT WE SERVE</span>
+    <h2 data-es="Nueve prote&iacute;nas, t&uacute; decides">Nine proteins, your call</h2>
+  </div>
+  <div class="pills">
+    <span class="pill" tabindex="0">Asada<span class="tip">Grilled Steak</span></span>
+    <span class="pill" tabindex="0">Pastor<span class="tip">Marinated Pork</span></span>
+    <span class="pill" tabindex="0">Pollo<span class="tip">Chicken</span></span>
+    <span class="pill" tabindex="0">Chorizo<span class="tip">Mexican Sausage</span></span>
+    <span class="pill" tabindex="0">Suadero<span class="tip">Beef Brisket</span></span>
+    <span class="pill" tabindex="0">Cabeza<span class="tip">Beef Cheek</span></span>
+    <span class="pill" tabindex="0">Lengua<span class="tip">Beef Tongue</span></span>
+    <span class="pill" tabindex="0">Tripa<span class="tip">Tripe</span></span>
+    <span class="pill" tabindex="0">Buche<span class="tip">Pork Stomach</span></span>
+  </div>
+</div></section>
+
+<section class="sec" id="story"><div class="wrap story-flex">
+  <div class="story-text">
+    <span class="sec-tag" data-es="AS&Iacute; TRABAJAMOS">HOW WE ROLL</span>
+    <h2 data-es="Trompo real, fuego real">Real trompo, real fire</h2>
+    <p class="lead" data-es="Cada orden comienza en el trompo: cerdo marinado apilado y cortado al momento sobre fuego abierto, tal como se hace en las calles de casa.">Every order starts at the trompo &mdash; marinated pork stacked high and shaved to order over an open flame, the way it&rsquo;s done on the streets back home.</p>
+  </div>
+  <div class="story-img"><img src="img_trompo.jpg" alt="Trompo al pastor over open flame at Tacos Los Mas Buscados"></div>
+</div></section>
+
+<section class="sec" id="find"><div class="wrap split find">
+  <div>
+    <span class="sec-tag" data-es="UBICACI&Oacute;N">FIND US</span>
+    <h2>197 NE 3rd St, Bend, OR 97701</h2>
+    <p class="lead" style="margin-bottom:22px" data-es="Estacionados en el lote de Stars, junto al Motel 6.">Parked in the Stars lot, next to Motel 6.</p>
+    <div class="hero-btns">
+      <a class="btn btn-primary" href="https://www.google.com/maps?q=197+NE+3rd+St,+Bend,+OR+97701" target="_blank" rel="noopener" data-es="C&Oacute;MO LLEGAR">GET DIRECTIONS</a>
+      <a class="btn btn-ghost" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+    </div>
+  </div>
+  <div class="map"><iframe src="https://www.google.com/maps?q=197+NE+3rd+St,+Bend,+OR+97701&output=embed" loading="lazy" allowfullscreen></iframe></div>
+</div></section>
+
+<section class="cta-band"><div class="wrap">
+  <h2 data-es="Vis&iacute;tanos Hoy">Stop By Today</h2>
+  <p data-es="197 NE 3rd St, Bend, OR &middot; Lote de Stars, junto al Motel 6">197 NE 3rd St, Bend, OR &middot; Stars lot, next to Motel 6</p>
+  <div class="cta-buttons">
+    <a class="btn btn-primary" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+    <a class="btn btn-ghost" href="#find" data-es="C&Oacute;MO LLEGAR">GET DIRECTIONS</a>
+  </div>
+</div></section>
+
+<div class="logo-divider"><div class="logo-badge">LOS MAS<br>BUSCADOS<br><span style="font-size:11px">EST. BEND, OR</span></div></div>
+<footer class="foot" id="contact"><div class="wrap">
+  <h4 data-es="S&Iacute;GUENOS">FOLLOW US</h4>
+  <div class="foot-social"><a href="https://www.instagram.com/tacoslosmas/" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+  <a href="https://www.instagram.com/tacoslosmas/" class="foot-handle" target="_blank" rel="noopener">@tacoslosmas</a>
+  <div class="copyright"><span data-es="&copy; 2026 Tacos &ldquo;Los Mas Buscados&rdquo;. Todos los derechos reservados.">&copy; 2026 Tacos &ldquo;Los Mas Buscados&rdquo;. All rights reserved.</span><span class="maintain-credit" data-es-html="Sitio creado y mantenido con &lt;a href=&quot;https://maintain-styles.pages.dev&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;mAIntAIn Styles&lt;/a&gt;">Site built &amp; maintained with <a href="https://maintain-styles.pages.dev" target="_blank" rel="noopener">mAIntAIn Styles</a></span></div>
+</div></footer>
+
+<button class="totop" id="totop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><img src="pepper-chili-svgrepo-com.svg" alt=""></button>
+<script>window.addEventListener('scroll',function(){document.getElementById('totop').classList.toggle('show',window.scrollY>320);},{passive:true});
+document.querySelectorAll('.pill').forEach(function(el){
+  el.addEventListener('click',function(e){
+    e.stopPropagation();
+    var open = el.classList.contains('tip-show');
+    document.querySelectorAll('.tip-show').forEach(function(o){o.classList.remove('tip-show');});
+    if(!open) el.classList.add('tip-show');
+  });
+});
+document.addEventListener('click',function(){document.querySelectorAll('.tip-show').forEach(function(o){o.classList.remove('tip-show');});});
+</script>
+<script>
+(function(){
+  var LANG_KEY='tlmb_lang';
+  function getLang(){try{return localStorage.getItem(LANG_KEY)||'en';}catch(e){return 'en';}}
+  function setLang(l){try{localStorage.setItem(LANG_KEY,l);}catch(e){}}
+  function apply(lang){
+    document.querySelectorAll('[data-es]').forEach(function(el){
+      if(el.dataset.enOrig===undefined) el.dataset.enOrig=el.textContent;
+      el.textContent = lang==='es' ? el.dataset.es : el.dataset.enOrig;
+    });
+    document.querySelectorAll('[data-es-html]').forEach(function(el){
+      if(el.dataset.enOrigHtml===undefined) el.dataset.enOrigHtml=el.innerHTML;
+      el.innerHTML = lang==='es' ? el.dataset.esHtml : el.dataset.enOrigHtml;
+    });
+    document.documentElement.setAttribute('lang', lang);
+    var btn=document.getElementById('langToggle');
+    if(btn) btn.textContent = lang==='es' ? 'ENG' : 'ESP';
+  }
+  document.addEventListener('DOMContentLoaded', function(){
+    apply(getLang());
+    var btn=document.getElementById('langToggle');
+    if(btn) btn.addEventListener('click', function(){
+      var next = getLang()==='es' ? 'en' : 'es';
+      setLang(next);
+      apply(next);
+    });
+  });
+})();
+</script>
+</body></html>

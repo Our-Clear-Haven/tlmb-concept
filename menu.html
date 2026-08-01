@@ -1,0 +1,250 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Menu | Tacos &quot;LOS MAS BUSCADOS&quot; | Bend, OR</title>
+<meta name="description" content="Full menu for Tacos Los Mas Buscados -- tacos, burritos, quesadillas, huaraches, and more. Parked at 197 NE 3rd St, Bend, OR. Call 503-676-0660.">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Rye&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#7a1418; --primary-bright:#a8241f; --primary-deep:#0d1b2e;
+  --glow:#ffb84d; --accent:#d94f3d; --accent-deep:#a8241f; --on-accent:#241008;
+  --cream:#f4ece0; --cream-muted:#a9b8c9; --bg-deep:#0d1b2e; --panel:#142b45; --ink:#0a141f;
+  --font-head:'Rye',Georgia,serif; --font-body:'Inter',system-ui,Arial,sans-serif;
+  --font-wanted:'Alfa Slab One',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:92px}
+body{font-family:var(--font-body);color:var(--cream);line-height:1.6;
+  background-color:var(--bg-deep);
+  background-image:url('img_wood.jpg');
+  background-size:cover;
+  background-position:center top;
+  background-attachment:fixed;
+  background-blend-mode:multiply;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--font-head);line-height:1.12;font-weight:400}
+.wrap{max-width:1180px;margin:0 auto;padding:0 32px}
+.accent{color:var(--accent)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:7px;font-weight:700;font-family:var(--font-body);cursor:pointer;border:0;transition:background .25s ease,color .25s ease,border-color .25s ease,transform .2s ease,box-shadow .25s ease;font-size:15px}
+.btn-primary{background:var(--accent);color:var(--on-accent)}
+.btn-primary:hover{background:var(--accent-deep);transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.45)}
+.btn-ghost{background:transparent;border:1.5px solid var(--cream-muted);color:var(--cream)}
+.btn-ghost:hover{background:rgba(255,255,255,.12);border-color:var(--cream);transform:translateY(-2px)}
+.nav-cta .btn{padding:10px 20px;font-size:13px;border-radius:6px;letter-spacing:.5px}
+.nav{position:sticky;top:0;z-index:50;background:rgba(10,20,31,.92);backdrop-filter:blur(8px);border-bottom:1px solid rgba(255,255,255,.08);padding:18px 0}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-family:var(--font-head);font-weight:400;font-size:24px;color:var(--cream);display:flex;align-items:center;gap:10px;letter-spacing:.02em}
+.nav-links{display:flex;gap:32px;align-items:center}
+.nav-links a{font-weight:500;font-size:14px;letter-spacing:.5px;color:var(--cream-muted)}
+.nav-links a:hover{color:var(--cream)}
+.nav-cta{display:flex;gap:10px;align-items:center}
+.hamb{display:none;margin-left:auto;background:none;border:0;color:var(--cream);font-size:26px;cursor:pointer}
+.lang-toggle{position:fixed;top:98px;right:20px;background:rgba(10,20,31,.55);backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.3);color:var(--cream);font-size:11px;font-weight:700;letter-spacing:.06em;padding:5px 12px;border-radius:999px;cursor:pointer;font-family:var(--font-body);z-index:60;box-shadow:0 4px 12px rgba(0,0,0,.35);transition:background .2s ease}
+.lang-toggle:hover{background:rgba(10,20,31,.8)}
+@media(max-width:900px){.lang-toggle{top:94px;right:16px}}
+.mobile-menu{display:none;flex-direction:column;align-items:center;text-align:center;background:var(--panel);padding:16px 22px;gap:14px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{text-transform:uppercase;letter-spacing:.5px}
+.mobile-order-btn{background:var(--accent)!important;color:var(--on-accent)!important;font-weight:700;text-align:center;padding:12px;border-radius:6px;width:100%}
+.mobile-call-btn{background:transparent!important;color:var(--cream)!important;font-weight:700;text-align:center;border:1px solid rgba(255,255,255,.25);padding:12px;border-radius:6px;width:100%}
+.sec-tag{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:13px;text-transform:uppercase}
+.lead{color:var(--cream-muted);font-size:17px;max-width:640px}
+.menu-wrap{max-width:900px;margin:0 auto;padding:50px 22px 70px}
+.menu-hero{background:radial-gradient(ellipse at 70% 30%,#210a09 0%,#5a1414 45%,#210a09 100%);border-radius:16px;padding:36px 28px;margin-bottom:30px;text-align:center}
+.menu-hero h1{font-size:34px;text-transform:uppercase;margin:8px 0 10px;color:var(--cream)}
+.menu-hero .lead{max-width:560px;margin:0 auto;color:#e4d9c8}
+.menu-proteins{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.menu-proteins span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:var(--cream);font-size:13px;font-weight:600;padding:6px 14px;border-radius:999px;position:relative;cursor:help}
+.menu-proteins span .tip{position:absolute;bottom:calc(100% + 10px);left:50%;transform:translateX(-50%) translateY(4px);background:var(--ink);color:var(--cream);font-size:12px;font-weight:600;padding:6px 10px;border-radius:6px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .18s ease,transform .18s ease;box-shadow:0 6px 16px rgba(0,0,0,.4);z-index:5}
+.menu-proteins span .tip::after{content:'';position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:var(--ink)}
+.menu-proteins span:hover .tip,.menu-proteins span:focus .tip,.menu-proteins span.tip-show .tip{opacity:1;transform:translateX(-50%) translateY(0)}
+.menu-jump{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 30px}
+.menu-jump a{background:var(--panel);border:1px solid rgba(255,255,255,.1);padding:7px 15px;border-radius:20px;font-size:14px;color:var(--cream-muted)}
+.menu-jump a:hover{color:var(--accent);border-color:var(--accent)}
+.menu-section{margin-bottom:40px}
+.menu-section h2{font-size:28px;color:var(--accent);border-bottom:1px solid rgba(255,255,255,.12);padding-bottom:8px;margin-bottom:16px}
+.menu-item{display:flex;justify-content:space-between;gap:18px;padding:12px 0;border-bottom:1px dashed rgba(255,255,255,.08)}
+.menu-item .nm{font-weight:600;color:var(--cream)}
+.menu-item .ds{color:var(--cream-muted);font-size:14px;margin-top:2px}
+.menu-item .pr{color:var(--glow);font-weight:700;white-space:nowrap;font-style:italic;opacity:.85}
+.menu-note{font-size:12.5px;color:var(--cream-muted);text-align:center;max-width:560px;margin:10px auto 0}
+.cta-buttons{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:26px}
+.logo-divider{background:#3a1210;padding:44px 0;text-align:center;display:flex;justify-content:center}
+.logo-badge{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a5f8a,var(--ink) 75%);border:3px solid var(--glow);display:flex;align-items:center;justify-content:center;text-align:center;font-family:var(--font-head);color:var(--glow);font-size:15px;line-height:1.3;padding:14px}
+.foot{background:transparent;padding:44px 0 30px;text-align:center}
+.foot h4{font-family:var(--font-head);font-size:18px;letter-spacing:.5px;margin-bottom:14px;color:var(--cream);text-transform:uppercase;font-weight:400}
+.foot a{color:var(--cream-muted);font-size:15px;display:block;margin-bottom:8px}
+.foot a:hover{color:var(--glow)}
+.foot-social{display:flex;justify-content:center;gap:24px;margin-bottom:12px}
+.social-icon{display:flex;align-items:center;justify-content:center;width:56px;height:56px;color:var(--cream-muted);transition:color .2s ease,transform .2s ease}
+.social-icon:hover{color:var(--cream);transform:translateY(-2px)}
+.social-icon svg{width:34px;height:34px}
+.foot-handle{color:var(--accent);font-weight:700;font-size:14px}
+.copyright{margin-top:20px;padding-top:18px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:var(--cream-muted);opacity:.8;display:flex;flex-direction:column;align-items:center;gap:6px;text-align:center}
+.copyright .maintain-credit a{display:inline;margin-bottom:0;color:var(--accent);font-weight:600;opacity:1}
+.totop{position:fixed;bottom:28px;right:28px;width:56px;height:56px;background:none;border:0;cursor:pointer;padding:0;opacity:0;pointer-events:none;transform:translateY(16px);transition:opacity .3s ease,transform .3s ease;z-index:999;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 4px 10px rgba(0,0,0,.5))}
+.totop img{width:100%;height:100%;object-fit:contain;transform:rotate(-55deg)}
+.totop.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.totop.show:hover{transform:translateY(-3px) scale(1.1)}
+@media(max-width:900px){
+ .nav-links,.nav-cta{display:none}.hamb{display:block}
+}
+</style></head><body>
+
+<nav class="nav"><div class="wrap">
+  <a class="brand" href="index.html">TACOS &ldquo;LOS MAS BUSCADOS&rdquo;</a>
+  <div class="nav-links">
+    <a href="menu.html" data-es="MEN&Uacute;">MENU</a>
+    <a href="index.html#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  </div>
+  <div class="nav-cta">
+    <a class="btn btn-ghost" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+    <a class="btn btn-primary" href="index.html#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  </div>
+  <button class="hamb" onclick="document.getElementById('mm').classList.toggle('open')">&#9776;</button>
+</div>
+<div class="mobile-menu" id="mm">
+  <a href="menu.html" data-es="Men&uacute;">Menu</a>
+  <a class="mobile-order-btn" href="index.html#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  <a class="mobile-call-btn" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+</div></nav>
+<button class="lang-toggle" id="langToggle" type="button" aria-label="Switch language">ESP</button>
+
+<div class="menu-wrap">
+  <div class="menu-hero">
+    <span class="sec-tag" data-es="MEN&Uacute;">MENU</span>
+    <h1>Tacos &ldquo;Los Mas Buscados&rdquo;</h1>
+    <p class="lead" data-es="Cada platillo incluye la prote&iacute;na de tu elecci&oacute;n. Precios para Huaraches, Sopes y Memelas a&uacute;n se est&aacute;n confirmando con el due&ntilde;o.">Every item below comes with your choice of protein. Prices for Huaraches, Sopes, and Memelas are still being confirmed with the owner.</p>
+    <div class="menu-proteins">
+      <span tabindex="0">Asada<span class="tip">Grilled Steak</span></span>
+      <span tabindex="0">Pastor<span class="tip">Marinated Pork</span></span>
+      <span tabindex="0">Pollo<span class="tip">Chicken</span></span>
+      <span tabindex="0">Chorizo<span class="tip">Mexican Sausage</span></span>
+      <span tabindex="0">Suadero<span class="tip">Beef Brisket</span></span>
+      <span tabindex="0">Cabeza<span class="tip">Beef Cheek</span></span>
+      <span tabindex="0">Lengua<span class="tip">Beef Tongue</span></span>
+      <span tabindex="0">Tripa<span class="tip">Tripe</span></span>
+      <span tabindex="0">Buche<span class="tip">Pork Stomach</span></span>
+    </div>
+  </div>
+
+  <div class="menu-jump">
+    <a href="#tacos">Tacos</a><a href="#mulitas">Mulitas</a><a href="#burritos">Burritos</a>
+    <a href="#alambres">Alambres</a><a href="#vampiros">Vampiros</a><a href="#quesadillas">Quesadillas</a>
+    <a href="#huaraches">Huaraches</a><a href="#papas">Papas Rellenas</a><a href="#tortas">Tortas</a>
+    <a href="#gringas">Gringas</a><a href="#sopes">Sopes</a><a href="#memelas">Memelas</a>
+  </div>
+
+  <section class="menu-section" id="tacos"><h2>Tacos</h2>
+    <div class="menu-item"><div><div class="nm">Taco</div><div class="ds" data-es="La prote&iacute;na de tu elecci&oacute;n en dos tortillas de ma&iacute;z, con cebolla y cilantro.">Your choice of protein on two corn tortillas, topped with onion and cilantro.</div></div><div class="pr">$3.50</div></div>
+  </section>
+
+  <section class="menu-section" id="mulitas"><h2>Mulitas</h2>
+    <div class="menu-item"><div><div class="nm">Mulita</div><div class="ds" data-es="Tortilla de ma&iacute;z a la plancha rellena de queso derretido y la carne de tu elecci&oacute;n, doblada como una mini quesadilla.">Griddled corn tortilla stuffed with melted cheese and your choice of meat, folded like a mini quesadilla.</div></div><div class="pr">$7</div></div>
+  </section>
+
+  <section class="menu-section" id="burritos"><h2>Burritos</h2>
+    <div class="menu-item"><div><div class="nm">Burrito</div><div class="ds" data-es="Tortilla de harina enrollada con la carne de tu elecci&oacute;n, arroz, frijoles y salsa.">Flour tortilla rolled with your choice of meat, rice, beans, and salsa.</div></div><div class="pr">$13</div></div>
+  </section>
+
+  <section class="menu-section" id="alambres"><h2>Alambres</h2>
+    <div class="menu-item"><div><div class="nm">Alambre</div><div class="ds" data-es="Carne a la parrilla con pimientos, cebolla y queso derretido, servida con tortillas aparte.">Grilled meat with peppers, onion, and melted cheese, served with tortillas on the side.</div></div><div class="pr">$20</div></div>
+  </section>
+
+  <section class="menu-section" id="vampiros"><h2>Vampiros</h2>
+    <div class="menu-item"><div><div class="nm">Vampiro</div><div class="ds" data-es="Tortilla de ma&iacute;z crujiente a la parrilla con queso derretido y la carne de tu elecci&oacute;n.">Crispy grilled corn tortilla topped with melted cheese and your choice of meat.</div></div><div class="pr">$10</div></div>
+  </section>
+
+  <section class="menu-section" id="quesadillas"><h2>Quesadillas</h2>
+    <div class="menu-item"><div><div class="nm">Quesadilla</div><div class="ds" data-es="Tortilla de harina a la plancha rellena de queso derretido y la carne de tu elecci&oacute;n.">Griddled flour tortilla stuffed with melted cheese and your choice of meat.</div></div><div class="pr">$14</div></div>
+  </section>
+
+  <section class="menu-section" id="huaraches"><h2>Huaraches</h2>
+    <div class="menu-item"><div><div class="nm">Huarache</div><div class="ds" data-es="Base ovalada de masa con frijoles, la carne de tu elecci&oacute;n, salsa, pepino y r&aacute;bano.">Oblong masa base topped with beans, your choice of meat, salsa, cucumber, and radish.</div></div><div class="pr" data-es="Preguntar">Ask</div></div>
+  </section>
+
+  <section class="menu-section" id="papas"><h2>Papas Rellenas</h2>
+    <div class="menu-item"><div><div class="nm">Papa Rellena</div><div class="ds" data-es="Papa rellena cargada con la carne de tu elecci&oacute;n, queso derretido y salsa.">Loaded stuffed potato with your choice of meat, melted cheese, and salsa.</div></div><div class="pr">$15</div></div>
+  </section>
+
+  <section class="menu-section" id="tortas"><h2>Tortas</h2>
+    <div class="menu-item"><div><div class="nm">Torta</div><div class="ds" data-es="S&aacute;ndwich mexicano cargado con la carne de tu elecci&oacute;n, queso e ingredientes frescos.">Mexican sandwich piled with your choice of meat, cheese, and fresh toppings.</div></div><div class="pr">$15</div></div>
+  </section>
+
+  <section class="menu-section" id="gringas"><h2>Gringas</h2>
+    <div class="menu-item"><div><div class="nm">Gringa</div><div class="ds" data-es="Tortilla de harina a la plancha con queso derretido y al pastor.">Griddled flour tortilla with melted cheese and al pastor.</div></div><div class="pr">$10</div></div>
+  </section>
+
+  <section class="menu-section" id="sopes"><h2>Sopes</h2>
+    <div class="menu-item"><div><div class="nm">Sope</div><div class="ds" data-es="Base gruesa de masa con frijoles, queso y la carne de tu elecci&oacute;n.">Thick masa base topped with beans, cheese, and your choice of meat.</div></div><div class="pr" data-es="Preguntar">Ask</div></div>
+  </section>
+
+  <section class="menu-section" id="memelas"><h2>Memelas</h2>
+    <div class="menu-item"><div><div class="nm">Memela</div><div class="ds" data-es="Base de masa a la plancha con frijoles, queso y la carne de tu elecci&oacute;n.">Griddled masa base topped with beans, cheese, and your choice of meat.</div></div><div class="pr" data-es="Preguntar">Ask</div></div>
+  </section>
+
+  <p class="menu-note" data-es="Precios de Huaraches, Sopes y Memelas est&aacute;n pendientes de confirmaci&oacute;n con el due&ntilde;o.">Prices for Huaraches, Sopes, and Memelas are still being confirmed with the owner.</p>
+
+  <div class="cta-buttons">
+    <a class="btn btn-primary" href="tel:+15036760660" data-es="LLAMAR (503) 676-0660">CALL (503) 676-0660</a>
+    <a class="btn btn-ghost" href="index.html#find" data-es="UBICACI&Oacute;N">FIND US</a>
+  </div>
+</div>
+
+<div class="logo-divider"><div class="logo-badge">LOS MAS<br>BUSCADOS<br><span style="font-size:11px">EST. BEND, OR</span></div></div>
+<footer class="foot" id="contact"><div class="wrap">
+  <h4 data-es="S&Iacute;GUENOS">FOLLOW US</h4>
+  <div class="foot-social"><a href="https://www.instagram.com/tacoslosmas/" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg></a></div>
+  <a href="https://www.instagram.com/tacoslosmas/" class="foot-handle" target="_blank" rel="noopener">@tacoslosmas</a>
+  <div class="copyright"><span data-es="&copy; 2026 Tacos &ldquo;Los Mas Buscados&rdquo;. Todos los derechos reservados.">&copy; 2026 Tacos &ldquo;Los Mas Buscados&rdquo;. All rights reserved.</span><span class="maintain-credit" data-es-html="Sitio creado y mantenido con &lt;a href=&quot;https://maintain-styles.pages.dev&quot; target=&quot;_blank&quot; rel=&quot;noopener&quot;&gt;mAIntAIn Styles&lt;/a&gt;">Site built &amp; maintained with <a href="https://maintain-styles.pages.dev" target="_blank" rel="noopener">mAIntAIn Styles</a></span></div>
+</div></footer>
+
+<button class="totop" id="totop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})"><img src="pepper-chili-svgrepo-com.svg" alt=""></button>
+<script>window.addEventListener('scroll',function(){document.getElementById('totop').classList.toggle('show',window.scrollY>320);},{passive:true});
+document.querySelectorAll('.menu-proteins span').forEach(function(el){
+  el.addEventListener('click',function(e){
+    e.stopPropagation();
+    var open = el.classList.contains('tip-show');
+    document.querySelectorAll('.tip-show').forEach(function(o){o.classList.remove('tip-show');});
+    if(!open) el.classList.add('tip-show');
+  });
+});
+document.addEventListener('click',function(){document.querySelectorAll('.tip-show').forEach(function(o){o.classList.remove('tip-show');});});
+</script>
+<script>
+(function(){
+  var LANG_KEY='tlmb_lang';
+  function getLang(){try{return localStorage.getItem(LANG_KEY)||'en';}catch(e){return 'en';}}
+  function setLang(l){try{localStorage.setItem(LANG_KEY,l);}catch(e){}}
+  function apply(lang){
+    document.querySelectorAll('[data-es]').forEach(function(el){
+      if(el.dataset.enOrig===undefined) el.dataset.enOrig=el.textContent;
+      el.textContent = lang==='es' ? el.dataset.es : el.dataset.enOrig;
+    });
+    document.querySelectorAll('[data-es-html]').forEach(function(el){
+      if(el.dataset.enOrigHtml===undefined) el.dataset.enOrigHtml=el.innerHTML;
+      el.innerHTML = lang==='es' ? el.dataset.esHtml : el.dataset.enOrigHtml;
+    });
+    document.documentElement.setAttribute('lang', lang);
+    var btn=document.getElementById('langToggle');
+    if(btn) btn.textContent = lang==='es' ? 'ENG' : 'ESP';
+  }
+  document.addEventListener('DOMContentLoaded', function(){
+    apply(getLang());
+    var btn=document.getElementById('langToggle');
+    if(btn) btn.addEventListener('click', function(){
+      var next = getLang()==='es' ? 'en' : 'es';
+      setLang(next);
+      apply(next);
+    });
+  });
+})();
+</script>
+</body></html>
